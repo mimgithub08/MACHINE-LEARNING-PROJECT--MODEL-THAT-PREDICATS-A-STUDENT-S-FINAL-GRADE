@@ -1,3 +1,6 @@
 {
-    "r.lsp.promptToInstall": false
+    "r.lsp.promptToInstall": false,
+    "workbench.editorAssociations": {
+        "file:/home/amazon/Desktop/student/student-mat-clean.csv": "default"
+    }
 }
